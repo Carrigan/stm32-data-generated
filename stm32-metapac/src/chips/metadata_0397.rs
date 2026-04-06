@@ -9457,6 +9457,11 @@ pub(crate) static PERIPHERALS: &[Peripheral] = &[
                 af: Some(7),
             },
             PeripheralPin {
+                pin: "PE9",
+                signal: "DE",
+                af: Some(7),
+            },
+            PeripheralPin {
                 pin: "PF6",
                 signal: "RX",
                 af: Some(7),
